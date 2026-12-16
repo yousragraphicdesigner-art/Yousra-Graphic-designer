@@ -1,0 +1,6 @@
+{
+  "name": "يسرى مصممة جرافيك",
+  "description": "التطبيق الرسمي للسيرة الذاتية ومعرض الأعمال وقائمة الخدمات لمصممة الجرافيك يسرى (منذ 2009 حتى الآن) مع استقبال الطلبات عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

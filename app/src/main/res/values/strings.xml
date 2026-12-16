@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">يسرى مصممة جرافيك</string>
+    <string name="designer_full_name">يسرى أبو السعود</string>
+    <string name="designer_full_title">يسرى مصممة جرافيك</string>
+    <string name="designer_english_title">YOUSRA GRAPHIC DESIGNER</string>
+    <string name="designer_since">SINCE 2009 UNTIL NOW</string>
+    <string name="designer_since_ar">منذ 2009 حتى الآن</string>
+    <string name="designer_handle">Yousra.Graphic.Designer</string>
+
+    <!-- Navigation -->
+    <string name="nav_cv">السيرة</string>
+    <string name="nav_portfolio">الخدمات</string>
+    <string name="nav_samples">أعمالي</string>
+    <string name="nav_pricing">الأسعار</string>
+    <string name="nav_order">اطلب</string>
+
+    <!-- Services Guide -->
+    <string name="portfolio_title">الخدمات والتخصصات</string>
+    <string name="portfolio_subtitle">تخصصاتنا الإبداعية والتقنية منظمة ومكتوبة بوضوح</string>
+    <string name="view_service_packages">عرض الباقات والأسعار</string>
+    <string name="request_similar_whatsapp">اطلب الخدمة عبر واتساب</string>
+
+    <!-- Work Samples & Albums -->
+    <string name="samples_title">ألبومات الأعمال</string>
+    <string name="samples_subtitle">تصفح ألبومات أعمالي المصورة أو اضغط على أي ألبوم للتكبير وطلب عمل مماثل</string>
+    <string name="view_work_samples">عرض الألبوم</string>
+    <string name="request_sample_whatsapp">اطلب عمل مماثل</string>
+
+    <!-- Price List -->
+    <string name="pricing_title">قائمة الأسعار والباقات</string>
+    <string name="pricing_subtitle">اختر القسم المطلوب للاطلاع على الباقات والأسعار بالجنيه المصري</string>
+    <string name="order_now_whatsapp">اطلب الآن عبر واتساب</string>
+    <string name="add_to_quote">أضف للطلب</string>
+    <string name="added_to_quote">تمت الإضافة</string>
+
+    <!-- CV -->
+    <string name="cv_about_title">نبذة عني</string>
+    <string name="cv_programs_title">البرامج</string>
+    <string name="cv_skills_title">المهارات</string>
+    <string name="cv_web_title">تصميم المواقع الإلكترونية</string>
+    <string name="cv_ai_title">الذكاء الاصطناعي</string>
+    <string name="cv_terms_title">أساسيات العمل</string>
+    <string name="cv_social_title">روابط السوشيال ميديا</string>
+    <string name="open_all_social_links">فتح كل روابط السوشيال ميديا</string>
+    <string name="contact_whatsapp">اطلب عبر واتساب</string>
+
+    <!-- Direct Order & Client Form -->
+    <string name="order_title">طلب خدمة تصميم</string>
+    <string name="order_subtitle">أدخل بياناتك ونوع الخدمة لإرسال الطلب مباشرة عبر واتساب</string>
+    <string name="client_name_label">الاسم أو اسم المشروع</string>
+    <string name="client_name_placeholder">اكتب اسمك أو اسم البراند</string>
+    <string name="client_phone_label">رقم تواصل العميل (اختياري)</string>
+    <string name="client_phone_placeholder">رقم الواتساب أو الهاتف للتواصل معك</string>
+    <string name="service_type_label">نوع الخدمة المطلوبة</string>
+    <string name="project_brief_label">تفاصيل المشروع / البريف</string>
+    <string name="project_brief_placeholder">اكتب تفاصيل الطلب، الألوان، المقاسات أو أي ملاحظات…</string>
+    <string name="target_whatsapp_label">إرسال عبر</string>
+    <string name="send_order_whatsapp">إرسال الطلب عبر واتساب</string>
+</resources>
