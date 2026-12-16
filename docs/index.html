@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>يسرى مصممة جرافيك | السيرة الذاتية والأعمال والأسعار</title>
+  <meta name="description" content="السيرة الذاتية وألبومات الأعمال وقائمة الأسعار والطلب المباشر عبر واتساب - يسرى أبو السعود مصممة جرافيك وهويات بصرية منذ 2009." />
+  <link rel="icon" type="image/png" href="assets/yousra_logo_emblem.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-row">
+          <div class="logo-ring">
+            <img src="assets/yousra_logo_emblem.png" alt="يسرى مصممة جرافيك" />
+          </div>
+          <div>
+            <h1 class="brand-title">يسرى مصممة جرافيك</h1>
+            <div class="brand-since">SINCE 2009 UNTIL NOW</div>
+          </div>
+        </div>
+
+        <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+          <button class="nav-pill active" data-nav="cv">السيرة</button>
+          <button class="nav-pill" data-nav="services">الخدمات</button>
+          <button class="nav-pill" data-nav="albums">أعمالي</button>
+          <button class="nav-pill" data-nav="pricing">الأسعار</button>
+          <button class="nav-pill" data-nav="order">اطلب</button>
+        </nav>
+
+        <button class="btn btn-wa" id="topWaBtn" style="min-height:40px;padding:6px 14px;">واتساب</button>
+      </div>
+    </header>
+
+    <main class="main-container" id="mainContent"></main>
+
+    <div class="quote-float" id="quoteFloatBar" style="display:none;"></div>
+
+    <nav class="bottom-nav" aria-label="التنقل السفلي">
+      <button class="bnav-item active" data-nav="cv"><span>السيرة</span></button>
+      <button class="bnav-item" data-nav="services"><span>الخدمات</span></button>
+      <button class="bnav-item" data-nav="albums"><span>أعمالي</span></button>
+      <button class="bnav-item" data-nav="pricing"><span>الأسعار</span></button>
+      <button class="bnav-item" data-nav="order"><span>اطلب</span></button>
+    </nav>
+  </div>
+
+  <div id="modalRoot"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
